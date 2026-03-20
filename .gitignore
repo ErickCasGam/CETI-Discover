@@ -1,0 +1,18 @@
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+UserSettings/
+Build/
+Builds/
+
+# Unity auto files
+*.csproj
+*.unityproj
+*.sln
+
+# Burst debug
+*_BurstDebugInformation_DoNotShip/
+
+# OS
+.DS_Store
+Thumbs.db

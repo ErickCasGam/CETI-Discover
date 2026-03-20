@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: d7dc2b73423858a44b4ddfe81b660036
+  - enabled: 1
+    path: Assets/Scenes/Horario.unity
+    guid: c97f119ffe1a5ad44b3b1d43349d6b08
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: 4963fc705e6845f4ca3c7d1412de4999
+  - enabled: 1
+    path: Assets/Scenes/Minijuego1.unity
+    guid: 3c3afb77f222a264aa22d83162cdf99b
+  - enabled: 1
+    path: Assets/Scenes/Minijuego2.unity
+    guid: ba3c754cdefde5c458b9e6aa2ad575ac
+  - enabled: 1
+    path: Assets/Scenes/Zona1.unity
+    guid: 2085a833138b74948bd82ed96b402e04
+  - enabled: 1
+    path: Assets/Scenes/Zona2.unity
+    guid: 044332e359a9f424083b6355ee885639
+  - enabled: 1
+    path: Assets/Scenes/Zona3.unity
+    guid: bbc80fd7224920c489d3a49c4833f317
+  - enabled: 1
+    path: Assets/Scenes/Zona4.unity
+    guid: b25b7f92486ba5748ad40d3781465e08
+  - enabled: 1
+    path: Assets/Scenes/Zona5.unity
+    guid: b5a720d17835d2f45ad217d4d4b0b02a
+  - enabled: 1
+    path: Assets/Scenes/Salon_A.unity
+    guid: 68a387709b6969a44899804fc6bcc181
+  - enabled: 1
+    path: "Assets/Scenes/Ba\xF1o.unity"
+    guid: 47f273452a711d94387624b7a8823598
+  - enabled: 1
+    path: Assets/Scenes/Zona2_2.unity
+    guid: c81968467e925db41979c36f4ee41362
+  - enabled: 1
+    path: Assets/Scenes/Zona2_3.unity
+    guid: f231f4d37a106354ea1f8636509cf7b1
+  m_configObjects: {}
